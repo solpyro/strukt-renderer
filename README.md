@@ -153,6 +153,12 @@ To regenerate after code changes:
 npm run build && node demo/generate.mjs
 ```
 
+The demo is automatically rebuilt and published to **GitHub Pages** by the
+[`deploy-pages.yml`](.github/workflows/deploy-pages.yml) workflow whenever
+`src/`, `demo/`, or `tests/examples/` change on `main` (or via manual
+dispatch). Enable Pages for the repository once under
+**Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
 ---
 
 ## Package layout
